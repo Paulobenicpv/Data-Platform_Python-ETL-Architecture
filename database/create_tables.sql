@@ -1,0 +1,6 @@
+
+CREATE TABLE IF NOT EXISTS characters (
+id SERIAL PRIMARY KEY,
+name VARCHAR(100),
+species VARCHAR(100)
+);
